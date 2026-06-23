@@ -1,2 +1,2 @@
-# Poc2
-Jenkins automatically builds +Docker runs your app
+# Poc7
+Jenkins automatically builds +Ansible for agentless Deployment 
