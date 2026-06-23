@@ -1,7 +1,7 @@
 const http = require('http');
 
 const server = http.createServer((req, res) => {
-    res.end("Hello from Poc2 CI/CD 🚀");
+    res.end("Hello from Poc7 CI/CD ");
 });
 
 server.listen(3000, () => {
